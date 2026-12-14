@@ -17,7 +17,7 @@ releases of external databases:
  - ChEMBL (v36)
  - NCI Thesaurus (26.11e)
  - MitelmanDB (20261015)
- - CIViC (20261208)
+ - CIViC (20261214)
 
 ### Getting started
 
