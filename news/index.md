@@ -1,5 +1,11 @@
 # Changelog
 
+## Version 2.4.3
+
+- Updated CIViC data (20261214)
+- Updated NCI Thesaurus (26.11e)
+- Updated Open Targets Platform (2026.12)
+
 ## Version 2.4.1
 
 - Updated CIViC data (20261022)
